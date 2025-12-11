@@ -1,0 +1,17 @@
+AMAZON/
+Amazon Forest Dataset/
+amazon-processed-large/
+dataset/
+LANDCOVER/
+landcover-processed/
+landcover-patches-processed/
+models/
+metrics/  # optional, if it gets big
+*.rar
+*.zip
+.ipynb_checkpoints/
+.mypy_cache/
+__pycache__/
+
+
+
